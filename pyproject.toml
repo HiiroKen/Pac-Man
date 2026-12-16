@@ -1,0 +1,26 @@
+[project]
+name = "pacman"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "json5>=0.17.3",
+    "mazegen",
+    "pydantic>=2.0",
+    "pygame>=2.6.1",
+    "pyinstaller>=6.22.3",
+]
+
+[tool.uv.sources]
+mazegen = { path = "mazegen-0.1.0-py3-none-any.whl" }
+
+[tool.mypy]
+plugins = ["pydantic.mypy"]
+ignore_missing_imports = true
+
+
+[dependency-groups]
+dev = [
+    "pyinstaller>=6.22.3",
+]
